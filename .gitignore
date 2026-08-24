@@ -1,0 +1,38 @@
+# Python virtual environment
+.venv/
+venv/
+env/
+
+# Python generated files
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Generated datasets and pipeline output
+data/raw/*.csv
+data/processed/*.csv
+data/rejected/*.csv
+data/audit/*.json
+
+# Generated model files
+models/*.joblib
+models/*.pkl
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
